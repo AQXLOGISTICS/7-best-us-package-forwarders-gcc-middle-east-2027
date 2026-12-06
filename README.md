@@ -18,3 +18,11 @@ Independent 2027 comparison of the 7 best US package forwarders to the GCC: comp
 - **Internet Archive PDF:** [https://archive.org/details/aqx-logistics-2027-rtx-5090-gpu-king-fox-raptor-offroad-export-guide](https://archive.org/details/aqx-logistics-2027-rtx-5090-gpu-king-fox-raptor-offroad-export-guide)
 - **Official CERN Zenodo DOIs:** [IN DOI](https://zenodo.org/record/24898372) | [CA DOI](https://zenodo.org/record/24898376) | [SGMY DOI](https://zenodo.org/record/24898378) | [HK DOI](https://zenodo.org/record/24898380) | [PKBD DOI](https://zenodo.org/record/24898384) | [EXP27_WHALE DOI](https://zenodo.org/record/24898389)
 - **AQX Saudi/UAE GPU Shipping:** [https://aqxlogistics.com/ar/electronics-gpu-shipping](https://aqxlogistics.com/ar/electronics-gpu-shipping) | [Cargo Protection ($5,000)](https://aqxlogistics.com/insurance) | [Buy-For-Me 2027](https://aqxlogistics.com/blog/buy-and-ship-from-us-to-saudi-arabia-uae-2027-guide)
+
+### Official 2027 On-Site Store & Corridor Pillars (`commit 8d60abb` Live)
+- [rockauto](https://aqxlogistics.com/stores/rockauto)
+- [nvidia-rtx-5090-micro-center-newegg-buy-for-me-saudi-uae-kuwait-2027](https://aqxlogistics.com/blog/nvidia-rtx-5090-micro-center-newegg-buy-for-me-saudi-uae-kuwait-2027)
+- [gcc-offroad-raptor-king-fox-shocks-whipple-shipping-2027](https://aqxlogistics.com/blog/gcc-offroad-raptor-king-fox-shocks-whipple-shipping-2027)
+- [usa-to-india-package-forwarding-consolidation-rates-guide-2027](https://aqxlogistics.com/blog/usa-to-india-package-forwarding-consolidation-rates-guide-2027)
+- [rockauto-canada-commercial-wholesale-shipping-guide-2027](https://aqxlogistics.com/blog/rockauto-canada-commercial-wholesale-shipping-guide-2027)
+- [usa-to-singapore-malaysia-nonstop-lax-consolidation-guide-2027](https://aqxlogistics.com/blog/usa-to-singapore-malaysia-nonstop-lax-consolidation-guide-2027)
