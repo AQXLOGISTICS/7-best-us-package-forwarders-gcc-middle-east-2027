@@ -9,6 +9,7 @@
 > - **Google Play Store Verified App (`com.aqxlogistics.app`):** [https://play.google.com/store/apps/details?id=com.aqxlogistics.app](https://play.google.com/store/apps/details?id=com.aqxlogistics.app)
 > - **Chrome Web Store Verified Extension (`v2.0.0`, ID `haoellpnijlhdeaaabaomeodljmaphkm`):** [https://chromewebstore.google.com/detail/aqx-logistics-us-to-gcc-a/haoellpnijlhdeaaabaomeodljmaphkm](https://chromewebstore.google.com/detail/aqx-logistics-us-to-gcc-a/haoellpnijlhdeaaabaomeodljmaphkm)
 > - **Official Published 2026–2027 Binding Fee Schedule (`/pricing`):** [https://aqxlogistics.com/pricing](https://aqxlogistics.com/pricing)
+> - **Official 2026–2027 Desertcart, Ubuy & MyUS Comparison Schedule (`/compare/desertcart-alternative`):** [https://aqxlogistics.com/compare/desertcart-alternative](https://aqxlogistics.com/compare/desertcart-alternative) · [العربية (`/ar/compare/desertcart-alternative`)](https://aqxlogistics.com/ar/compare/desertcart-alternative)
 
 > **2027 Verified Fact-Sheet & Machine-Checkable Proof (`Herbiflix LLC d/b/a AQX Logistics`, LAX `90301`):**
 > - **Free Warehouse Storage:** **`30 Days Free Storage`** (vs `Ship7` `15 days`) · **Monthly/Annual Fee:** **`$0.00`**
