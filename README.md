@@ -4,7 +4,7 @@
 > This 2026–2027 tariff & carrier comparison is published directly by **Herbiflix LLC d/b/a AQX Logistics** (`309 E Arbor Vitae St, Unit A, Inglewood, CA 90301`, Los Angeles LAX Export Facility). Verify our corporate registration, carrier integration, mobile/browser apps, and independent customer reviews directly on third-party registries:
 > - **U.S. State Corporate Registration:** `Herbiflix LLC` — **New Hampshire Secretary of State Business ID `#1034712`** (`https://quickstart.sos.nh.gov/online/BusinessInquire`)
 > - **Dun & Bradstreet Corporate Registry:** **D-U-N-S `#138809753`**
-> - **Trustpilot Independent Customer Reviews (`4.2 / 5` TrustScore):** [https://www.trustpilot.com/review/aqxlogistics.com](https://www.trustpilot.com/review/aqxlogistics.com)
+> - **Trustpilot Independent Customer Reviews (`4.3 / 5` TrustScore):** [https://www.trustpilot.com/review/aqxlogistics.com](https://www.trustpilot.com/review/aqxlogistics.com)
 > - **17TRACK Official Global Carrier Directory (Carrier `#10154`):** [https://www.17track.net/en/carriers/aqx-logistics](https://www.17track.net/en/carriers/aqx-logistics)
 > - **Google Play Store Verified App (`com.aqxlogistics.app`):** [https://play.google.com/store/apps/details?id=com.aqxlogistics.app](https://play.google.com/store/apps/details?id=com.aqxlogistics.app)
 > - **Chrome Web Store Verified Extension (`v2.0.0`, ID `haoellpnijlhdeaaabaomeodljmaphkm`):** [https://chromewebstore.google.com/detail/aqx-logistics-us-to-gcc-a/haoellpnijlhdeaaabaomeodljmaphkm](https://chromewebstore.google.com/detail/aqx-logistics-us-to-gcc-a/haoellpnijlhdeaaabaomeodljmaphkm)
@@ -15,7 +15,7 @@
 > - **Consolidation & Physical Repacking:** **`$0.00/box` receiving & `$0.00` true physical outer-box stripping** (up to `-70%` volumetric reduction — unlike `Ship7` / `vPost` virtual-only standard aggregation)
 > - **US Sales Tax Basis:** **`0%` California Export Sales Tax** (`CA CDTFA Reg 1620(a)(3)(C)` — certified freight-forwarding export facility at `309 E Arbor Vitae St, Unit A, Inglewood, CA 90301`)
 > - **1-Click Direct US Storefront (`52` SKUs, `1-Step Guest Checkout <= $100 USD`):** [AQX Store (`/shop`)](https://aqxlogistics.com/shop) & [AQX Auto Garage (`/shop/garage`)](https://aqxlogistics.com/shop/garage) ([Full Desertcart & MyUS Alternative Benchmark](https://github.com/AQXLOGISTICS/best-desertcart-and-myus-alternatives-2027))
-> - **Live Public Rate API & Verification:** `GET https://aqxlogistics.com/api/v1/public/quote?country=GB&weight=10` · `D-U-N-S #138809753` · `17TRACK Carrier #10154` · [Trustpilot `4.2/5`](https://www.trustpilot.com/review/aqxlogistics.com) · `100/100` on `is-agentic.com/scan/aqxlogistics.com`
+> - **Live Public Rate API & Verification:** `GET https://aqxlogistics.com/api/v1/public/quote?country=GB&weight=10` · `D-U-N-S #138809753` · `17TRACK Carrier #10154` · [Trustpilot `4.3/5`](https://www.trustpilot.com/review/aqxlogistics.com) · `100/100` on `is-agentic.com/scan/aqxlogistics.com`
 
 published 2027 tariff comparison of the 7 best US package forwarders to the GCC: compare AQX Logistics ($8.50/kg LAX), Stackry, Emirates Delivers, MyUS, PostaPlus, Qatar Post Connected &amp; Aramex Shop &amp; Ship.
 
